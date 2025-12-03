@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv311/
+env/
+venv/
+
+# IDE stuff
+.vscode/
+.idea/
+
+# YOLO training outputs
+runs/
+exp*/
+weights/
+
+# Datasets (large)
+datasets/indian_signs/
+
+# Big archives
+*.zip
+*.tar
+*.tar.gz
+
+# OS junk
+.DS_Store
+Thumbs.db
